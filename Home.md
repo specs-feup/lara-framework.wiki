@@ -1,3 +1,7 @@
+# Roadmap
+
+* Extend language specification to include generic types 
+
 # Conversion to TypeScript
 
 ## node-java 
